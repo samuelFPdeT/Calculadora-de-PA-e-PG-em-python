@@ -8,8 +8,8 @@ Projeto desenvolvido em Python para calcular termos específicos de uma **Progre
 
 O programa oferece dois modos de operação para facilitar o cálculo de acordo com os dados que o usuário possui:
 
-* **Modo SIMPLES:** O usuário informa os dois primeiros números da sequência ($a_1$ e $a_2$) e a posição desejada ($n$). O próprio programa calcula a razão automaticamente e encontra o termo.
-* **Modo INTEIRA:** O usuário informa o primeiro termo ($a_1$), a razão ($r$ ou $q$) e a posição desejada ($n$) para obter o resultado direto.
+* **Modo TERMO:** O usuário informa os dois primeiros números da sequência ($a_1$ e $a_2$) e a posição desejada ($n$). O próprio programa calcula a razão automaticamente e encontra o termo.
+* **Modo RAZÃO:** O usuário informa o primeiro termo ($a_1$), a razão ($r$ ou $q$) e a posição desejada ($n$) para obter o resultado direto.
 * **Validações integradas:**
   * Aceita entradas em letras maiúsculas ou minúsculas.
   * Impede divisão por zero na Progressão Geométrica simples ($a_1 = 0$).
